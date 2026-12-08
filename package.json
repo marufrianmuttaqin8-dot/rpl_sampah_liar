@@ -1,0 +1,12 @@
+{
+  "name": "rpl-sampah-liar",
+  "version": "1.0.0",
+  "description": "Sistem Pelaporan dan Pemantauan Sampah Liar Berbasis Web (logika inti)",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/demo.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED"
+}
