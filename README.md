@@ -50,3 +50,4 @@ npm run demo    # menjalankan contoh alur: lapor, verifikasi, tangani, selesai
 ## Catatan
 
 Versi ini berisi logika inti (domain) dengan penyimpanan di memori agar mudah diuji. Antarmuka web dan koneksi ke MySQL (`db/schema.sql`) merupakan tahap pengembangan berikutnya.
+Status : Repositori aktif
