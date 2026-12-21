@@ -52,3 +52,5 @@ npm run demo    # menjalankan contoh alur: lapor, verifikasi, tangani, selesai
 Versi ini berisi logika inti (domain) dengan penyimpanan di memori agar mudah diuji. Antarmuka web dan koneksi ke MySQL (`db/schema.sql`) merupakan tahap pengembangan berikutnya.
 Status : Repositori aktif
 - Modul penanganan petugas (verifikasi, bukti, riwayat status) sudah dicek.
+
+Modul notifikasi, hapus laporan, dan skema database sudah dicek.
